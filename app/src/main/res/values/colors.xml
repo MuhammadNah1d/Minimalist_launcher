@@ -1,0 +1,12 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_surface">#FF121212</color>
+    <color name="dark_divider">#FF2A2A2A</color>
+    <color name="light_surface">#FFF5F5F5</color>
+    <color name="light_divider">#FFE0E0E0</color>
+    <color name="text_secondary_dark">#99FFFFFF</color>
+    <color name="text_secondary_light">#99000000</color>
+    <color name="accent_blue">#FF4A90E2</color>
+    <color name="transparent_scrim">#66000000</color>
+</resources>
