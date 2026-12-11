@@ -1,4 +1,5 @@
-# Olauncher250
+# Minimalist_launcher
+
 
 A minimal, distraction-free Android launcher inspired by [Olauncher](https://github.com/tanujnotes/Olauncher).
 
