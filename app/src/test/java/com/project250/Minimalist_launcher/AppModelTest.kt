@@ -1,6 +1,6 @@
-package com.project250.olauncher
+package com.project250.Minimalist_launcher
 
-import com.project250.olauncher.data.AppModel
+import com.project250.Minimalist_launcher.data.AppModel
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

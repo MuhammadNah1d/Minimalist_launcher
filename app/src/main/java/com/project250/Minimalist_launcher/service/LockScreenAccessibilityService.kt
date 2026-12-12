@@ -1,4 +1,4 @@
-package com.project250.olauncher.service
+package com.project250.Minimalist_launcher.service
 
 import android.accessibilityservice.AccessibilityService
 import android.os.Build

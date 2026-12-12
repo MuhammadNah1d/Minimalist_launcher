@@ -1,4 +1,4 @@
-package com.project250.olauncher.data
+package com.project250.Minimalist_launcher.data
 
 import android.content.ComponentName
 import android.content.Context

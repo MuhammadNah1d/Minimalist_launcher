@@ -1,5 +1,4 @@
-# Minimalist_launcher
-
+# Minimalist Launcher
 
 A minimal, distraction-free Android launcher inspired by [Olauncher](https://github.com/tanujnotes/Olauncher).
 

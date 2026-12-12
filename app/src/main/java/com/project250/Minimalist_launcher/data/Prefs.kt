@@ -1,11 +1,11 @@
-package com.project250.olauncher.data
+package com.project250.Minimalist_launcher.data
 
 import android.content.Context
 import android.content.SharedPreferences
 
 class Prefs(context: Context) {
     private val prefs: SharedPreferences =
-        context.getSharedPreferences("olauncher_prefs", Context.MODE_PRIVATE)
+        context.getSharedPreferences("minimalist_launcher_prefs", Context.MODE_PRIVATE)
 
     companion object {
         const val THEME_DARK = 0

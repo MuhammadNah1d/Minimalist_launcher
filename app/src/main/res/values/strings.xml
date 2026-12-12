@@ -1,8 +1,8 @@
 <resources>
-    <string name="app_name">Olauncher</string>
+    <string name="app_name">Minimalist Launcher</string>
     <string name="settings_title">Settings</string>
-    <string name="accessibility_service_label">Olauncher Double-Tap Lock</string>
-    <string name="accessibility_service_description">Allows Olauncher to lock your screen when you double-tap on the home screen. No screen content or personal data is ever read or collected.</string>
+    <string name="accessibility_service_label">Minimalist Launcher Double-Tap Lock</string>
+    <string name="accessibility_service_description">Allows Minimalist Launcher to lock your screen when you double-tap on the home screen. No screen content or personal data is ever read or collected.</string>
     <string name="search_apps_hint">Search apps…</string>
     <string name="tap_to_select_app">Select app</string>
     <string name="no_apps_found">No apps found</string>

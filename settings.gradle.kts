@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Olauncher250"
+rootProject.name = "Minimalist_launcher"
 include(":app")

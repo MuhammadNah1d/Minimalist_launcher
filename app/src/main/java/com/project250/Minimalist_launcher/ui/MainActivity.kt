@@ -1,4 +1,4 @@
-package com.project250.olauncher.ui
+package com.project250.Minimalist_launcher.ui
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -25,14 +25,14 @@ import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.project250.olauncher.R
-import com.project250.olauncher.data.AppModel
-import com.project250.olauncher.data.AppRepository
-import com.project250.olauncher.data.Prefs
-import com.project250.olauncher.databinding.ActivityMainBinding
-import com.project250.olauncher.service.LockScreenAccessibilityService
-import com.project250.olauncher.util.OnSwipeTouchListener
-import com.project250.olauncher.util.SystemHelper
+import com.project250.Minimalist_launcher.R
+import com.project250.Minimalist_launcher.data.AppModel
+import com.project250.Minimalist_launcher.data.AppRepository
+import com.project250.Minimalist_launcher.data.Prefs
+import com.project250.Minimalist_launcher.databinding.ActivityMainBinding
+import com.project250.Minimalist_launcher.service.LockScreenAccessibilityService
+import com.project250.Minimalist_launcher.util.OnSwipeTouchListener
+import com.project250.Minimalist_launcher.util.SystemHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -164,7 +164,7 @@ class MainActivity : AppCompatActivity() {
                     MaterialAlertDialogBuilder(this@MainActivity)
                         .setTitle("Enable Double-Tap to Lock")
                         .setMessage(
-                            "To lock your screen with a double-tap, enable \"Olauncher Double-Tap Lock\" in Android Accessibility Settings."
+                            "To lock your screen with a double-tap, enable \"Minimalist Launcher Double-Tap Lock\" in Android Accessibility Settings."
                         )
                         .setPositiveButton("Open Settings") { _, _ ->
                             SystemHelper.openAccessibilitySettings(this@MainActivity)

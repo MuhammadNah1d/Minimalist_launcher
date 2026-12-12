@@ -1,16 +1,16 @@
-package com.project250.olauncher.ui
+package com.project250.Minimalist_launcher.ui
 
 import android.graphics.Color
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.project250.olauncher.R
-import com.project250.olauncher.data.AppRepository
-import com.project250.olauncher.data.Prefs
-import com.project250.olauncher.databinding.ActivitySettingsBinding
-import com.project250.olauncher.service.LockScreenAccessibilityService
-import com.project250.olauncher.util.SystemHelper
+import com.project250.Minimalist_launcher.R
+import com.project250.Minimalist_launcher.data.AppRepository
+import com.project250.Minimalist_launcher.data.Prefs
+import com.project250.Minimalist_launcher.databinding.ActivitySettingsBinding
+import com.project250.Minimalist_launcher.service.LockScreenAccessibilityService
+import com.project250.Minimalist_launcher.util.SystemHelper
 
 class SettingsActivity : AppCompatActivity() {
 
@@ -134,7 +134,7 @@ class SettingsActivity : AppCompatActivity() {
                 MaterialAlertDialogBuilder(this)
                     .setTitle("Accessibility Service Required")
                     .setMessage(
-                        "Enable \"Olauncher Double-Tap Lock\" in Accessibility Settings to lock the screen with a double-tap."
+                        "Enable \"Minimalist Launcher Double-Tap Lock\" in Accessibility Settings to lock the screen with a double-tap."
                     )
                     .setPositiveButton("Open Settings") { _, _ ->
                         SystemHelper.openAccessibilitySettings(this)

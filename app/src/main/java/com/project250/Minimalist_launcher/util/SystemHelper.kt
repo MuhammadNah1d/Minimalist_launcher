@@ -1,4 +1,4 @@
-package com.project250.olauncher.util
+package com.project250.Minimalist_launcher.util
 
 import android.annotation.SuppressLint
 import android.content.Context

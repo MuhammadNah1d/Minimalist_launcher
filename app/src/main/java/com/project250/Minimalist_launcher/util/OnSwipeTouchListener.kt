@@ -1,4 +1,4 @@
-package com.project250.olauncher.util
+package com.project250.Minimalist_launcher.util
 
 import android.content.Context
 import android.view.GestureDetector

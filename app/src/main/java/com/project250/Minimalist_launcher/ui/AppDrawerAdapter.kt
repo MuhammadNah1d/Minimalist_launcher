@@ -1,4 +1,4 @@
-package com.project250.olauncher.ui
+package com.project250.Minimalist_launcher.ui
 
 import android.view.Gravity
 import android.view.LayoutInflater
@@ -7,8 +7,8 @@ import android.widget.TextView
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.project250.olauncher.R
-import com.project250.olauncher.data.AppModel
+import com.project250.Minimalist_launcher.R
+import com.project250.Minimalist_launcher.data.AppModel
 
 class AppDrawerAdapter(
     private val onAppClick: (AppModel) -> Unit,

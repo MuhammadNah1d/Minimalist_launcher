@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.project250.olauncher"
+    namespace = "com.project250.Minimalist_launcher"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.project250.olauncher"
+        applicationId = "com.project250.Minimalist_launcher"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
